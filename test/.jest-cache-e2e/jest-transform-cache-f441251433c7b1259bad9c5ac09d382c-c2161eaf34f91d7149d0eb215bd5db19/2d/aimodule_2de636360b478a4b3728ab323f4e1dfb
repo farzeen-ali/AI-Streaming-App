@@ -1,0 +1,23 @@
+3ae41e34e37ee521bcbefb2085213fbe
+"use strict";
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.AiModule = void 0;
+const common_1 = require("@nestjs/common");
+const ai_controller_1 = require("./ai.controller");
+const ai_service_1 = require("./ai.service");
+let AiModule = class AiModule {
+};
+exports.AiModule = AiModule;
+exports.AiModule = AiModule = __decorate([
+    (0, common_1.Module)({
+        controllers: [ai_controller_1.AiController],
+        providers: [ai_service_1.AiService],
+    })
+], AiModule);
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJmaWxlIjoiQzpcXFVzZXJzXFxUZWNoemVlblxcRGVza3RvcFxcU3RyZWFtaW5nIEFJXFxzdHJlYW1pbmctYWktYXBwXFxzcmNcXGFpXFxhaS5tb2R1bGUudHMiLCJtYXBwaW5ncyI6Ijs7Ozs7Ozs7O0FBQUEsMkNBQXdDO0FBQ3hDLG1EQUErQztBQUMvQyw2Q0FBeUM7QUFNbEMsSUFBTSxRQUFRLEdBQWQsTUFBTSxRQUFRO0NBQUcsQ0FBQTtBQUFYLDRCQUFRO21CQUFSLFFBQVE7SUFKcEIsSUFBQSxlQUFNLEVBQUM7UUFDTixXQUFXLEVBQUUsQ0FBQyw0QkFBWSxDQUFDO1FBQzNCLFNBQVMsRUFBRSxDQUFDLHNCQUFTLENBQUM7S0FDdkIsQ0FBQztHQUNXLFFBQVEsQ0FBRyIsIm5hbWVzIjpbXSwic291cmNlcyI6WyJDOlxcVXNlcnNcXFRlY2h6ZWVuXFxEZXNrdG9wXFxTdHJlYW1pbmcgQUlcXHN0cmVhbWluZy1haS1hcHBcXHNyY1xcYWlcXGFpLm1vZHVsZS50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBNb2R1bGUgfSBmcm9tICdAbmVzdGpzL2NvbW1vbic7XG5pbXBvcnQgeyBBaUNvbnRyb2xsZXIgfSBmcm9tICcuL2FpLmNvbnRyb2xsZXInO1xuaW1wb3J0IHsgQWlTZXJ2aWNlIH0gZnJvbSAnLi9haS5zZXJ2aWNlJztcblxuQE1vZHVsZSh7XG4gIGNvbnRyb2xsZXJzOiBbQWlDb250cm9sbGVyXSxcbiAgcHJvdmlkZXJzOiBbQWlTZXJ2aWNlXSxcbn0pXG5leHBvcnQgY2xhc3MgQWlNb2R1bGUge31cbiJdLCJ2ZXJzaW9uIjozfQ==

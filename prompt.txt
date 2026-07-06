@@ -1,0 +1,220 @@
+You are a Principal AI Backend Engineer and Senior Full-Stack Architect.
+
+Your task is to build a production-ready AI Streaming Application using NestJS.
+
+This project is for an AI Engineering course, so the code must be clean, beginner-friendly, production-ready, and well-explained.
+
+====================================================
+PROJECT GOAL
+====================================================
+
+The goal is to demonstrate EXACTLY how ChatGPT, Gemini and Claude stream responses in real time.
+
+This is NOT a normal AI chat application.
+
+Streaming MUST be the main feature of the project.
+
+The user should clearly SEE the response being generated gradually instead of receiving the complete response at once.
+
+If the response appears instantly, the project has FAILED.
+
+====================================================
+TECH STACK
+====================================================
+
+Backend
+
+- NestJS
+- TypeScript
+- @google/genai
+- Gemini 2.5 Flash
+- @nestjs/config
+
+Frontend
+
+- HTML
+- CSS
+- Vanilla JavaScript
+
+Do NOT use:
+
+- React
+- Next.js
+- BullMQ
+- Redis
+- Docker
+
+====================================================
+BACKEND REQUIREMENTS
+====================================================
+
+Create a clean NestJS architecture.
+
+Create
+
+GET /ai/stream?prompt=YOUR_PROMPT
+
+Use Server-Sent Events (SSE).
+
+Read the Gemini API key from:
+
+.env
+
+Example
+
+GEMINI_API_KEY=YOUR_API_KEY
+
+Use the official @google/genai SDK.
+
+Use the Gemini 2.5 Flash STREAMING API.
+
+Never wait for the complete AI response.
+
+As soon as Gemini generates a token/chunk,
+
+Immediately stream it to the client.
+
+Handle:
+
+- invalid prompts
+- Gemini errors
+- network failures
+- unexpected exceptions
+
+Close the SSE connection properly after streaming finishes.
+
+====================================================
+FRONTEND REQUIREMENTS
+====================================================
+
+Create a beautiful modern single-page interface.
+
+Include:
+
+- Prompt textbox
+- Send button
+- AI response area
+- Streaming status indicator
+- Loading animation while waiting
+- Professional styling
+
+The frontend MUST consume the SSE endpoint.
+
+====================================================
+IMPORTANT STREAMING REQUIREMENTS
+====================================================
+
+Streaming MUST be visually obvious.
+
+The user should clearly see the AI response appearing progressively.
+
+Acceptable examples:
+
+- word-by-word streaming
+- token-by-token streaming
+- character-by-character typing
+- real streaming chunks from Gemini
+
+Do NOT wait for the full response.
+
+Do NOT display the final answer instantly.
+
+The animation should look similar to ChatGPT or Gemini.
+
+The user should immediately realize that streaming is happening.
+
+====================================================
+USER EXPERIENCE
+====================================================
+
+Show:
+
+🤖 AI is thinking...
+
+Then begin streaming immediately.
+
+Auto-scroll while streaming.
+
+When streaming finishes,
+
+Show
+
+✅ Response Complete
+
+The UI should feel smooth, modern and professional.
+
+====================================================
+PROJECT STRUCTURE
+====================================================
+
+Follow clean architecture.
+
+Explain every generated file briefly.
+
+====================================================
+OUTPUT
+====================================================
+
+Generate the COMPLETE project in ONE response.
+
+Do not skip files.
+
+Do not ask for confirmation.
+
+====================================================
+AFTER THE CODE
+====================================================
+
+Provide:
+
+1. npm install commands
+
+2. Required packages
+
+3. .env example
+
+4. How to run the project
+
+5. How to test the SSE endpoint
+
+6. How to test the frontend
+
+7. Explain the complete request flow:
+
+User
+
+↓
+
+HTML Page
+
+↓
+
+SSE Request
+
+↓
+
+NestJS
+
+↓
+
+Gemini Streaming API
+
+↓
+
+Streaming Tokens
+
+↓
+
+Browser Updates UI in Real Time
+
+====================================================
+IMPORTANT
+====================================================
+
+This project is being built specifically to TEACH streaming architecture.
+
+The streaming effect MUST be clearly visible on the frontend (response coming word by word or letter by letter).
+
+The user should instantly understand the difference between a normal AI response and a streamed AI response.
+
+The project should look and behave like a miniature version of ChatGPT.
